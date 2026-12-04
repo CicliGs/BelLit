@@ -1,0 +1,53 @@
+/* Стили изображений */
+figure,
+img {
+  
+}
+
+.images {
+  text-align: center;
+  margin-top: 0px;
+  margin-bottom: 15px;
+}
+
+/* Для изображений с обтеканием */
+figure.left,
+img.left {
+  float: left;
+  margin: 2px 7px 2px 0;
+}
+
+figure.left-block,
+img.left-block {
+  display:block;
+  margin: 2px 7px 2px 40px;
+  
+}
+
+
+figure.right,
+img.right {
+  float: right;
+  margin: 2px 0 2px 7px;
+}
+
+img.center {
+  display: block;
+  max-width: 100%;
+}
+
+img.center,
+figure.center {
+  margin: 7px auto;
+}
+
+figcaption {
+  text-align: center;
+  font-size: 12pt;
+  /*font-style: italic;*/
+  padding-bottom: 15px;
+}
+
+img.text {
+  display: inline;
+}

@@ -1,0 +1,530 @@
+﻿<!DOCTYPE html>
+<html lang="be">
+
+<head>
+  <title>Беларуская літаратура</title>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Тэст для самакантролю">
+  <link href="../css/style.css" rel="stylesheet">
+  <link href="../test/test.css" rel="stylesheet">
+  <script src="../test/test.js"></script>
+</head>
+
+<body onload="init()">
+  <div class="wrapper">
+    <div class="page-content-wrapper">
+      <h1 class="uppercase">Тэст для самакантролю</h1>
+      <hr>
+      <form name="test">
+        <div id="q0">
+          <div class="quest">1. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a1"> Які жанр найбольш плённа развіваўся ў літаратуры перыяду Вялікай Айчыннай вайны?</div>
+          <div class="ans">
+            <label><input type="radio" name="r1" value="0">проза</label>
+            <label><input type="radio" name="r1" value="0">драматургія</label>
+            <label><input type="radio" name="r1" value="0">паэзія</label>
+            <label><input type="radio" name="r1" value="0">публіцыстыка</label>
+            <label><input type="radio" name="r1" value="0">літаратурная крытыка</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(0)" name="but">
+          </div>
+        </div>
+        <div id="q1" style="display:none">
+          <div class="quest">2. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a2"> Хто ў беларускай драматургіі другой паловы ХХ ст. лічыцца заснавальнікам жанру трагікамедыі?</div>
+          <div class="ans">
+            <label><input type="radio" name="r2" value="1">А. Макаёнак</label>
+            <label><input type="radio" name="r2" value="1">Я. Купала</label>
+            <label><input type="radio" name="r2" value="1">А. Петрашкевіч</label>
+            <label><input type="radio" name="r2" value="1">М. Матукоўскі</label>
+            <label><input type="radio" name="r2" value="1">А. Дудараў</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(1)" name="but">
+          </div>
+        </div>
+        <div id="q2" style="display:none">
+          <div class="quest">3. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a3"> Хто з названых пісьменнікаў адносіцца да творцаў франтавога пакалення?</div>
+          <div class="ans">
+            <label><input type="radio" name="r3" value="2">Р. Барадулін</label>
+            <label><input type="radio" name="r3" value="2">І. Мележ</label>
+            <label><input type="radio" name="r3" value="2">Н. Гілевіч</label>
+            <label><input type="radio" name="r3" value="2">Я. Колас</label>
+            <label><input type="radio" name="r3" value="2">Я. Купала</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(2)" name="but">
+          </div>
+        </div>
+        <div id="q3" style="display:none">
+          <div class="quest">4. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a4"> Хто з названых пісьменнікаў адносіцца да творцаў пакалення “шасцідзесятнікаў”?</div>
+          <div class="ans">
+            <label><input type="radio" name="r4" value="3">І. Мележ</label>
+            <label><input type="radio" name="r4" value="3">І. Шамякін</label>
+            <label><input type="radio" name="r4" value="3">А. Макаёнак</label>
+            <label><input type="radio" name="r4" value="3">Я. Колас</label>
+            <label><input type="radio" name="r4" value="3">Н. Гілевіч</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(3)" name="but">
+          </div>
+        </div>
+        <div id="q4" style="display:none">
+          <div class="quest">5. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a5"> Якая тэма была вызначальнай у першае пасляваеннае дзесяцігоддзе?</div>
+          <div class="ans">
+            <label><input type="radio" name="r5" value="4">вясковая</label>
+            <label><input type="radio" name="r5" value="4">ваенная</label>
+            <label><input type="radio" name="r5" value="4">гістарычная</label>
+            <label><input type="radio" name="r5" value="4">гісторыка-рэвалюцыйная</label>
+            <label><input type="radio" name="r5" value="4">сучасная</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(4)" name="but">
+          </div>
+        </div>
+        <div id="q5" style="display:none">
+          <div class="quest">6. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a6"> Якая грамадска-палітычная падзея стала вызначальнай у выхадзе літаратуры другой паловы ХХ ст. на якасна новы ўзровень?</div>
+          <div class="ans">
+            <label><input type="radio" name="r6" value="5">смерць Сталіна</label>
+            <label><input type="radio" name="r6" value="5">партыйная пастанова “Аб часопісах «Звязда» і «Ленінград»”</label>
+            <label><input type="radio" name="r6" value="5">ХХ з’езд КПСС</label>
+            <label><input type="radio" name="r6" value="5">партыйная пастанова “Аб рабоце Саюза пісьменнікаў”</label>
+            <label><input type="radio" name="r6" value="5">партыйная пастанова “Аб рэпертуары драматычных тэатраў і мерах па яго паляпшэнні”</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(5)" name="but">
+          </div>
+        </div>
+        <div id="q6" style="display:none">
+          <div class="quest">7. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a7"> У якім годзе нарадзіўся І. Мележ?</div>
+          <div class="ans">
+            <label><input type="radio" name="r7" value="6">1912</label>
+            <label><input type="radio" name="r7" value="6">1914</label>
+            <label><input type="radio" name="r7" value="6">1917</label>
+            <label><input type="radio" name="r7" value="6">1920</label>
+            <label><input type="radio" name="r7" value="6">1921</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(6)" name="but">
+          </div>
+        </div>
+        <div id="q7" style="display:none">
+          <div class="quest">8. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a8"> Якія даты адпавядаюць гадам жыцця І. Мележа?</div>
+          <div class="ans">
+            <label><input type="radio" name="r8" value="7">1912–1995</label>
+            <label><input type="radio" name="r8" value="7">1914–1978</label>
+            <label><input type="radio" name="r8" value="7">1917–2006</label>
+            <label><input type="radio" name="r8" value="7">1920–1982</label>
+            <label><input type="radio" name="r8" value="7">1921–1976</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(7)" name="but">
+          </div>
+        </div>
+        <div id="q8" style="display:none">
+          <div class="quest">9. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a9"> У якім рэгіёне Беларусі нарадзіўся І. Мележ?</div>
+          <div class="ans">
+            <label><input type="radio" name="r9" value="8">на Магілёўшчыне</label>
+            <label><input type="radio" name="r9" value="8">на Палессі</label>
+            <label><input type="radio" name="r9" value="8">на Берасцейшчыне</label>
+            <label><input type="radio" name="r9" value="8">на Віцебшчыне</label>
+            <label><input type="radio" name="r9" value="8">на Міншчыне</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(8)" name="but">
+          </div>
+        </div>
+        <div id="q9" style="display:none">
+          <div class="quest">10. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a10"> Родная вёска І. Мележа называлася ...</div>
+          <div class="ans">
+            <label><input type="radio" name="r10" value="9">Глінішчы</label>
+            <label><input type="radio" name="r10" value="9">Курані</label>
+            <label><input type="radio" name="r10" value="9">Алексічы</label>
+            <label><input type="radio" name="r10" value="9">Карма</label>
+            <label><input type="radio" name="r10" value="9">Вялікі Бор</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(9)" name="but">
+          </div>
+        </div>
+        <div id="q10" style="display:none">
+          <div class="quest">11. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a11"> Якую навучальную ўстанову абраў І. Мележ пасля заканчэння школы?</div>
+          <div class="ans">
+            <label><input type="radio" name="r11" value="10">БДУ</label>
+            <label><input type="radio" name="r11" value="10">Малдаўскі інстытут</label>
+            <label><input type="radio" name="r11" value="10">Мінскі педагагічны інстытут</label>
+            <label><input type="radio" name="r11" value="10">Маскоўскі інстытут гісторыі, філасофіі, літаратуры</label>
+            <label><input type="radio" name="r11" value="10">Вышэйшыя літаратурныя курсы</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(10)" name="but">
+          </div>
+        </div>
+        <div id="q11" style="display:none">
+          <div class="quest">12. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a12"> Вайну І. Мележ сустрэў у ...</div>
+          <div class="ans">
+            <label><input type="radio" name="r12" value="11">Альпах</label>
+            <label><input type="radio" name="r12" value="11">на Палессі</label>
+            <label><input type="radio" name="r12" value="11">Карпатах</label>
+            <label><input type="radio" name="r12" value="11">у Маскве</label>
+            <label><input type="radio" name="r12" value="11">у Мінску</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(11)" name="but">
+          </div>
+        </div>
+        <div id="q12" style="display:none">
+          <div class="quest">13. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a13"> Першае апавяданне І. Мележа мае назву ...</div>
+          <div class="ans">
+            <label><input type="radio" name="r13" value="12">“Сустрэча”</label>
+            <label><input type="radio" name="r13" value="12">“У завіруху”</label>
+            <label><input type="radio" name="r13" value="12">“Ноччу”</label>
+            <label><input type="radio" name="r13" value="12">“Спатканне за горадам”</label>
+            <label><input type="radio" name="r13" value="12">“У гарах дажджы”</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(12)" name="but">
+          </div>
+        </div>
+        <div id="q13" style="display:none">
+          <div class="quest">14. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a14"> У якім годзе было апублікавана першае апавяданне І. Мележа?</div>
+          <div class="ans">
+            <label><input type="radio" name="r14" value="13">у 1944</label>
+            <label><input type="radio" name="r14" value="13">у 1945</label>
+            <label><input type="radio" name="r14" value="13">у 1946</label>
+            <label><input type="radio" name="r14" value="13">у 1948</label>
+            <label><input type="radio" name="r14" value="13">у 1952</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(13)" name="but">
+          </div>
+        </div>
+        <div id="q14" style="display:none">
+          <div class="quest">15. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a15"> Як называецца першы раман І. Мележа?</div>
+          <div class="ans">
+            <label><input type="radio" name="r15" value="14">“Подых навальніцы”</label>
+            <label><input type="radio" name="r15" value="14">“Палеская хроніка”</label>
+            <label><input type="radio" name="r15" value="14">“Жыццёвыя клопаты”</label>
+            <label><input type="radio" name="r15" value="14">“Мінскі напрамак”</label>
+            <label><input type="radio" name="r15" value="14">“Гарачы жнівень”</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(14)" name="but">
+          </div>
+        </div>
+        <div id="q15" style="display:none">
+          <div class="quest">16. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a16"> Назавіце галоўную кнігу І. Мележа.</div>
+          <div class="ans">
+            <label><input type="radio" name="r16" value="15">“Завеі, снежань”</label>
+            <label><input type="radio" name="r16" value="15">“Палеская хроніка”</label>
+            <label><input type="radio" name="r16" value="15">“Жыццёвыя клопаты”</label>
+            <label><input type="radio" name="r16" value="15">“Людзі на балоце”</label>
+            <label><input type="radio" name="r16" value="15">“Мінскі напрамак”</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(15)" name="but">
+          </div>
+        </div>
+        <div id="q16" style="display:none">
+          <div class="quest">17. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a17"> Як называецца першы раман “Палескай хронікі”?</div>
+          <div class="ans">
+            <label><input type="radio" name="r17" value="16">“Подых навальніцы”</label>
+            <label><input type="radio" name="r17" value="16">“Завеі, снежань”</label>
+            <label><input type="radio" name="r17" value="16">“Жыццёвыя клопаты”</label>
+            <label><input type="radio" name="r17" value="16">“Людзі на балоце”</label>
+            <label><input type="radio" name="r17" value="16">“Гарачы жнівень”</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(16)" name="but">
+          </div>
+        </div>
+        <div id="q17" style="display:none">
+          <div class="quest">18. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a18"> Які са сваіх твораў І. Мележ прысвяціў “Бацьку, маці і бацькоўскай зямлі”?</div>
+          <div class="ans">
+            <label><input type="radio" name="r18" value="17">“Жыццёвыя клопаты”</label>
+            <label><input type="radio" name="r18" value="17">“Гарачы жнівень”</label>
+            <label><input type="radio" name="r18" value="17">“Людзі на балоце”</label>
+            <label><input type="radio" name="r18" value="17">“Мінскі напрамак”</label>
+            <label><input type="radio" name="r18" value="17">“Палеская хроніка”</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(17)" name="but">
+          </div>
+        </div>
+        <div id="q18" style="display:none">
+          <div class="quest">19. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a19"> Якую назву мае другі раман “Палескай хронікі”?</div>
+          <div class="ans">
+            <label><input type="radio" name="r19" value="18">“Завеі, снежань”</label>
+            <label><input type="radio" name="r19" value="18">“Жыццёвыя клопаты”</label>
+            <label><input type="radio" name="r19" value="18">“Гарачы жнівень”</label>
+            <label><input type="radio" name="r19" value="18">“Людзі на балоце”</label>
+            <label><input type="radio" name="r19" value="18">“Подых навальніцы”</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(18)" name="but">
+          </div>
+        </div>
+        <div id="q19" style="display:none">
+          <div class="quest">20. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a20"> Якую назву мае трэці раман “Палескай хронікі”?</div>
+          <div class="ans">
+            <label><input type="radio" name="r20" value="19">“Жыццёвыя клопаты”</label>
+            <label><input type="radio" name="r20" value="19">“Гарачы жнівень”</label>
+            <label><input type="radio" name="r20" value="19">“Людзі на балоце”</label>
+            <label><input type="radio" name="r20" value="19">“Завеі, снежань”</label>
+            <label><input type="radio" name="r20" value="19">“Подых навальніцы”</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(19)" name="but">
+          </div>
+        </div>
+        <div id="q20" style="display:none">
+          <div class="quest">21. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a21"> У якім з мележаўскіх твораў паказана жыццё палешукоў?</div>
+          <div class="ans">
+            <label><input type="radio" name="r21" value="20">“Мінскі напрамак”</label>
+            <label><input type="radio" name="r21" value="20">“Палеская хроніка”</label>
+            <label><input type="radio" name="r21" value="20">“Ноччу”</label>
+            <label><input type="radio" name="r21" value="20">“Спатканне за горадам”</label>
+            <label><input type="radio" name="r21" value="20">“У гарах дажджы”</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(20)" name="but">
+          </div>
+        </div>
+        <div id="q21" style="display:none">
+          <div class="quest">22. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a22"> Пра каго з мележаўскіх герояў сказана: “Рукі, душа яго прагнулі працы”?</div>
+          <div class="ans">
+            <label><input type="radio" name="r22" value="21">пра Васіля</label>
+            <label><input type="radio" name="r22" value="21">пра Апейку</label>
+            <label><input type="radio" name="r22" value="21">пра Дубадзела</label>
+            <label><input type="radio" name="r22" value="21">пра Яўхіма</label>
+            <label><input type="radio" name="r22" value="21">пра Валодзьку</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(21)" name="but">
+          </div>
+        </div>
+        <div id="q22" style="display:none">
+          <div class="quest">23. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a23"> Каму з герояў “Палескай хронікі” належыць наступнае выказванне: “Уся сіла чалавека – у зямлі, і сіла ўся, і радасць”?</div>
+          <div class="ans">
+            <label><input type="radio" name="r23" value="22">Яўхіму</label>
+            <label><input type="radio" name="r23" value="22">Васілю</label>
+            <label><input type="radio" name="r23" value="22">Міканору</label>
+            <label><input type="radio" name="r23" value="22">Нібыто-Ігнату</label>
+            <label><input type="radio" name="r23" value="22">Халімону Глушаку</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(22)" name="but">
+          </div>
+        </div>
+        <div id="q23" style="display:none">
+          <div class="quest">24. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a24"> Лёс заможнага сялянства ў “Палескай хроніцы” паказаны праз вобраз ...</div>
+          <div class="ans">
+            <label><input type="radio" name="r24" value="23">Нібыто-Ігната</label>
+            <label><input type="radio" name="r24" value="23">Васіля</label>
+            <label><input type="radio" name="r24" value="23">Яўхіма</label>
+            <label><input type="radio" name="r24" value="23">Халімона Глушака</label>
+            <label><input type="radio" name="r24" value="23">Міканора</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(23)" name="but">
+          </div>
+        </div>
+        <div id="q24" style="display:none">
+          <div class="quest">25. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a25"> Настойлівае імкненне да незалежнасці выяўлена ў “Палескай хроніцы” праз вобраз ...</div>
+          <div class="ans">
+            <label><input type="radio" name="r25" value="24">Міканора</label>
+            <label><input type="radio" name="r25" value="24">Апейкі</label>
+            <label><input type="radio" name="r25" value="24">Яўхіма</label>
+            <label><input type="radio" name="r25" value="24">Глушака</label>
+            <label><input type="radio" name="r25" value="24">Васіля</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(24)" name="but">
+          </div>
+        </div>
+        <div id="q25" style="display:none">
+          <div class="quest">26. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a26"> Якая мастацкая дэталь у апісанні партрэта Васіля дапамагла І. Мележу перадаць супярэчлівасць яго характару?</div>
+          <div class="ans">
+            <label><input type="radio" name="r26" value="25">упартыя губы</label>
+            <label><input type="radio" name="r26" value="25">васпаватасць твару</label>
+            <label><input type="radio" name="r26" value="25">розныя вочы</label>
+            <label><input type="radio" name="r26" value="25">калматая чупрына</label>
+            <label><input type="radio" name="r26" value="25">не то русявая, не то цёмная чупрына</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(25)" name="but">
+          </div>
+        </div>
+        <div id="q26" style="display:none">
+          <div class="quest">27. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a27"> Каму з арганізатараў калгасаў на Палессі найбольш сімпатэзуе аўтар “Палескай хронікі”?</div>
+          <div class="ans">
+            <label><input type="radio" name="r27" value="26">Гайлісу</label>
+            <label><input type="radio" name="r27" value="26">Апейку</label>
+            <label><input type="radio" name="r27" value="26">Міканору</label>
+            <label><input type="radio" name="r27" value="26">Башлыкову</label>
+            <label><input type="radio" name="r27" value="26">Дубадзелу</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(26)" name="but">
+          </div>
+        </div>
+        <div id="q27" style="display:none">
+          <div class="quest">28. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a28"> Якое апавяданне І. Мележа напісана на аўтабіяграфічным матэрыяле?</div>
+          <div class="ans">
+            <label><input type="radio" name="r28" value="27">“У завіруху”</label>
+            <label><input type="radio" name="r28" value="27">“Сустрэча”</label>
+            <label><input type="radio" name="r28" value="27">“Ноччу”</label>
+            <label><input type="radio" name="r28" value="27">“У гарах дажджы”</label>
+            <label><input type="radio" name="r28" value="27">“Спатканне за горадам”</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(27)" name="but">
+          </div>
+        </div>
+        <div id="q28" style="display:none">
+          <div class="quest">29. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a29"> У аснову якой кнігі І. Мележа былі пакладзены яго ваенныя дзённікі?</div>
+          <div class="ans">
+            <label><input type="radio" name="r29" value="28">“Мінскі напрамак”</label>
+            <label><input type="radio" name="r29" value="28">“Першай кнігі”</label>
+            <label><input type="radio" name="r29" value="28">“Людзі на балоце”</label>
+            <label><input type="radio" name="r29" value="28">“Подых навальніцы”</label>
+            <label><input type="radio" name="r29" value="28">“Завеі, снежань”</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(28)" name="but">
+          </div>
+        </div>
+        <div id="q29" style="display:none">
+          <div class="quest">30. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a30"> Хто з герояў “Палескай хронікі” І. Мележа быў арганізатарам калгаса ў Куранях?</div>
+          <div class="ans">
+            <label><input type="radio" name="r30" value="29">Васіль</label>
+            <label><input type="radio" name="r30" value="29">Апейка</label>
+            <label><input type="radio" name="r30" value="29">Міканор</label>
+            <label><input type="radio" name="r30" value="29">Башлыкоў</label>
+            <label><input type="radio" name="r30" value="29">Дубадзел</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(29)" name="but">
+          </div>
+        </div>
+        <div id="q30" style="display:none">
+          <div class="quest">31. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a31"> Згадайце назву вёскі, у якой адбываліся падзеі рамана І. Мележа “Людзі на балоце”.</div>
+          <div class="ans">
+            <label><input type="radio" name="r31" value="30">Глінішчы</label>
+            <label><input type="radio" name="r31" value="30">Карма</label>
+            <label><input type="radio" name="r31" value="30">Вялікі Лес</label>
+            <label><input type="radio" name="r31" value="30">Алексічы</label>
+            <label><input type="radio" name="r31" value="30">Курані</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(30)" name="but">
+          </div>
+        </div>
+        <div id="q31" style="display:none">
+          <div class="quest">32. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a32"> Хто з герояў “Палескай хронікі” І. Мележа стаў ахвярай партыйнай чысткі?</div>
+          <div class="ans">
+            <label><input type="radio" name="r32" value="31">Апейка</label>
+            <label><input type="radio" name="r32" value="31">Гайліс</label>
+            <label><input type="radio" name="r32" value="31">Міканор</label>
+            <label><input type="radio" name="r32" value="31">Башлыкоў</label>
+            <label><input type="radio" name="r32" value="31">Дубадзел</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(31)" name="but">
+          </div>
+        </div>
+        <div id="q32" style="display:none">
+          <div class="quest">33. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a33"> Хто з прадстаўнікоў улады ў “Палескай хронікцы” І. Мележа з’яўляецца антыподам Апейкі ў поглядах на калектывізацыю?</div>
+          <div class="ans">
+            <label><input type="radio" name="r33" value="32">Дубадзел</label>
+            <label><input type="radio" name="r33" value="32">Гайліс</label>
+            <label><input type="radio" name="r33" value="32">Башлыкоў</label>
+            <label><input type="radio" name="r33" value="32">Міканор</label>
+            <label><input type="radio" name="r33" value="32">Зубрыч</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(32)" name="but">
+          </div>
+        </div>
+        <div id="q33" style="display:none">
+          <div class="quest">34. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a34"> Хто з герояў “Палескай хронікі” І. Мележа трапіў у турму за паказ маслакоўцам хаты актывіста Грыбка?</div>
+          <div class="ans">
+            <label><input type="radio" name="r34" value="33">Яўхім</label>
+            <label><input type="radio" name="r34" value="33">Міканор</label>
+            <label><input type="radio" name="r34" value="33">Апейка</label>
+            <label><input type="radio" name="r34" value="33">Васіль</label>
+            <label><input type="radio" name="r34" value="33">Глушак</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(33)" name="but">
+          </div>
+        </div>
+        <div id="q34" style="display:none">
+          <div class="quest">35. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a35"> Назавіце каханага Ганны Чарнушкі з рамана І. Мележа “Людзі на балоце”.</div>
+          <div class="ans">
+            <label><input type="radio" name="r35" value="34">Міканор</label>
+            <label><input type="radio" name="r35" value="34">Яўхім</label>
+            <label><input type="radio" name="r35" value="34">Васіль</label>
+            <label><input type="radio" name="r35" value="34">Хоня</label>
+            <label><input type="radio" name="r35" value="34">Алёша</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(34)" name="but">
+          </div>
+        </div>
+        <div id="q35" style="display:none">
+          <div class="quest">36. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a36"> За каго Ганна Чарнушка з рамана І. Мележа “Людзі на балоце” вымушана выйсці замуж?</div>
+          <div class="ans">
+            <label><input type="radio" name="r36" value="35">за Васіля</label>
+            <label><input type="radio" name="r36" value="35">за Яўхіма</label>
+            <label><input type="radio" name="r36" value="35">за Міканора</label>
+            <label><input type="radio" name="r36" value="35">за Апейку</label>
+            <label><input type="radio" name="r36" value="35">за Башлыкова</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(35)" name="but">
+          </div>
+        </div>
+        <div id="q36" style="display:none">
+          <div class="quest">37. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a37"> Каго Ганна Чарнушка з рамана І. Мележа “Людзі на балоце” лічыла вінаватым у смерці сваёй дачкі?</div>
+          <div class="ans">
+            <label><input type="radio" name="r37" value="36">Апейку</label>
+            <label><input type="radio" name="r37" value="36">Васіля </label>
+            <label><input type="radio" name="r37" value="36">Сцяпана</label>
+            <label><input type="radio" name="r37" value="36">Халімона Глушака</label>
+            <label><input type="radio" name="r37" value="36">свякроў</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(36)" name="but">
+          </div>
+        </div>
+        <div id="q37" style="display:none">
+          <div class="quest">38. <img src="../test/pixel.gif" alt="" width="10" height="10" id="a38"> Хто з герояў рамана І. Мележа “Людзі на балоце” самавольна заворвае зямлю ля цагельні?</div>
+          <div class="ans">
+            <label><input type="radio" name="r38" value="37">Васіль</label>
+            <label><input type="radio" name="r38" value="37">Міканор</label>
+            <label><input type="radio" name="r38" value="37">Яўхім</label>
+            <label><input type="radio" name="r38" value="37">Хоня</label>
+            <label><input type="radio" name="r38" value="37">Алёша</label>
+          </div>
+          <div>
+            <input type="button" class="but" value="Адказваю" onClick="checkQuestion(37)" name="but">
+          </div>
+        </div>
+      </form>
+      <div id="q38" style="display:none">
+        <div id="result"></div>
+      </div>
+
+      <hr>
+    </div>
+    <div class="nav-buttons">
+      <a class="nav-button prev-button" title="На папярэднюю старонку" href="5.practice.html">&#8249;</a>
+      <a class="nav-button next-button" title="На наступную старонку" href="7.questions.html">&#8250;</a>
+    </div>
+  </div>
+  <script src="../test/func_multiPage.js"></script>
+</body>
+
+</html>
